@@ -35,9 +35,9 @@ interface ErrorMessage {
 
 type Message = SystemMessage | ToolMessage | UserHidableMessage | AssistantCCMessage | ErrorMessage
 
-const baseUrl = useLocalStorage('settings/llm/baseUrl', 'https://openrouter.ai/api/v1/')
-const apiKey = useLocalStorage('settings/llm/apiKey', '')
-const model = useLocalStorage('settings/llm/model', 'openai/gpt-4o-mini')
+const baseUrl = useLocalStorage('component-calling/llm/baseUrl', 'https://openrouter.ai/api/v1/')
+const apiKey = useLocalStorage('component-calling/llm/apiKey', '')
+const model = useLocalStorage('component-calling/llm/model', 'openai/gpt-4o-mini')
 
 const widgets = registerWidgets()
 
